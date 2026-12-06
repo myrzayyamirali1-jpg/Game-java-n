@@ -524,10 +524,10 @@ public class Game3DView extends FrameLayout {
         private static final float[] W_VISKICK = {0.16f,0.12f,0.22f};        // weapon model kick
         private static final float[] W_BLOOM = {0.16f,0.11f,0.30f};
         private static final float[] W_FOV = {48f,26f,56f};                  // ADS field of view
-        private static final float[] W_RELOAD_SPEED = {2.4f,2.4f,1.0f};   // plays the reload clip faster/slower
+        private static final float[] W_RELOAD_SPEED = {2.0f,2.0f,1.9f};   // plays the reload clip faster/slower
         private static final int[] W_BUZZ = {10,8,14};
         // hip pose in view space {x,y,z,yawDeg} (metres) and eye-to-rear-sight distance for ADS
-        private static final float[][] W_HIP = {{0.13f,-0.085f,-0.34f,0f},{0.13f,-0.14f,-0.34f,0f},{0.10f,-0.003f,-0.47f,0f}};
+        private static final float[][] W_HIP = {{0.10f,-0.13f,-0.34f,0f},{0.10f,-0.14f,-0.36f,0f},{0.07f,-0.10f,-0.38f,0f}};
         private static final float[] W_ADS_DIST = {0.22f,0.20f,0.28f};
         // enemy weapon behaviour: firing range (m) and damage multiplier
         private static final float[] EW_RANGE = {30f,30f,20f};
